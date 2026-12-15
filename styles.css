@@ -1,7 +1,9 @@
-body {
+:root {
     --tile-w: 12rem;
     --tile-h: 8.5rem;
+}
 
+body {
     color: white;
     font-family: "Comic Sans MS", "Comic Sans", cursive;
     display: flex;
@@ -13,6 +15,11 @@ body {
     background-size: 12rem;
     min-height: 100vh;
     animation: scroll-background 10s linear infinite;
+    margin: 0;
+}
+
+main {
+    flex: 1;
 }
 
 @keyframes scroll-background {
@@ -58,4 +65,34 @@ h1 {
 
 body > div {
     margin-bottom: 1rem;
+}
+
+table tbody {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+table tr {
+    display: contents;
+}
+
+td:first-child {
+    text-align: right;
+    padding-right: 15px;
+    border-right: 1px solid white;
+}
+
+td:last-child {
+    text-align: left;
+    padding-left: 15px;
+}
+
+footer {
+    background-color: rgba(10, 10, 20, 0.9);
+    align-self: stretch;
+    margin-top: auto;
+}
+
+footer table {
+    margin: 0 auto;
 }
