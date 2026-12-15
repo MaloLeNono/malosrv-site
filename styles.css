@@ -37,6 +37,7 @@ a {
 
 .cats {
     display: flex;
+    justify-content: center;
     flex-wrap: wrap;
     gap: 1rem;
 }
@@ -48,6 +49,7 @@ a {
 .cats img {
     width: 250px;
     height: 250px;
+    max-width: 100%;
     object-fit: cover;
     border-radius: 8px;
 }
