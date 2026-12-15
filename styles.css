@@ -1,9 +1,31 @@
 body {
+    --tile-w: 12rem;
+    --tile-h: 8.5rem;
+
+    color: white;
     font-family: "Comic Sans MS", "Comic Sans", cursive;
     display: flex;
     flex-direction: column;
     align-items: center;
     text-align: center;
+    background-color: #002a5c;
+    background-image: url("images/quebec_padded.png");
+    background-size: 12rem;
+    min-height: 100vh;
+    animation: scroll-background 10s linear infinite;
+}
+
+@keyframes scroll-background {
+    from {
+        background-position: 0 0;
+    }
+    to {
+        background-position: var(--tile-w) var(--tile-h);
+    }
+}
+
+a {
+    color:cornflowerblue;
 }
 
 .cats {
@@ -12,9 +34,28 @@ body {
     gap: 1rem;
 }
 
+.cats figure {
+    margin: 0;
+}
+
 .cats img {
     width: 250px;
     height: 250px;
     object-fit: cover;
     border-radius: 8px;
+}
+
+h1, body > div {
+    background-color: rgba(10, 10, 20, 0.9);
+    padding: 0.5rem 1.5rem;
+    border-radius: 8px;
+}
+
+h1 {
+    margin-bottom: 1rem;
+    font-size: 2.5rem;
+}
+
+body > div {
+    margin-bottom: 1rem;
 }
