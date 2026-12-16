@@ -11,7 +11,7 @@ body {
     align-items: center;
     text-align: center;
     background-color: #002a5c;
-    background-image: url("images/quebec_padded.png");
+    background-image: url("../images/quebec_padded.png");
     background-size: 12rem;
     min-height: 100vh;
     animation: scroll-background 10s linear infinite;
@@ -40,6 +40,14 @@ a {
     justify-content: center;
     flex-wrap: wrap;
     gap: 1rem;
+}
+
+.language {
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: 0.5rem;
+    border-radius: 0px 0px 8px 0px;
 }
 
 .cats figure {
